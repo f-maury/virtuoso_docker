@@ -3,7 +3,7 @@ version: '3.3'
 services:
   virtuoso:
     #build: .
-    image: openlink/virtuoso-opensource-7:latest
+    image: openlink/virtuoso-opensource-7:7.2.17-r25-g6eb68b6-ubuntu
     container_name: virtuoso
     restart: unless-stopped
     ports:
